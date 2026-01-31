@@ -1,0 +1,410 @@
+    body{
+    background-color: pink;
+    overflow: hidden;
+    text-align: center;
+    margin-top: 63px;
+    color: darkred;
+    margin: 0;
+    }
+
+    button {
+    background-color: orange;
+    border-radius: 50px;
+    font-style: italic;
+    height: 30px;
+    width: 100px;
+    color: whitesmoke;
+    }
+
+    img{
+    border: 3px solid rgba(139, 0, 0, 0.7);
+    border-radius: 35px;
+    }
+
+    #slider {
+    display: flex;
+    width: fit-content;
+    transition: transform 1.2s ease;
+    }
+
+    .page {
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 120px;
+    box-sizing: border-box;
+    }
+
+    #TrintaDias{
+    color: darkorchid;
+    text-align: center;
+    font-style: italic;
+    background-color: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 200px;
+    height: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #InfinitasRisadas{
+    color: whitesmoke;
+    text-align: center;
+    font-style: italic;
+    background-color: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 200px;
+    height: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #ZeroArrependimentos{
+    color: darkorchid;
+    text-align: center;
+    font-style: italic;
+    background-color: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 200px;
+    height: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #CemPorcentoDeCerteza{
+    color: whitesmoke;
+    text-align: center;
+    font-style: italic;
+    background-color: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 200px;
+    height: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #MinhaPromessa{
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #EuAmoTanto{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 190px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #EuMeApaixonei{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #SeVoceSoubesse{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #QuandoEuOlho{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #EuAmoCada{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    #ÉTaoInacreditavel{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #PoesiaAcusticaDois{
+    color: dark;
+    }
+
+    #EuMeApaixono{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+
+    #SeuJeito{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #SuaVoz{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #SeuCabelo{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #SeusOlhos{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #SeuEstilo{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #ComoVoceMeFazQuererSerMelhor{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 120px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #ComoNosConhecemos{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 260px;
+    height: 160px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #NossoPrimeiroMomento{
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 300px;
+    height: 160px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #Voce{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #SuaForça{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #ComoVocePensaEmNos{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #ComoVocePensaNoFuturo{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #ComoVoceMeFazSorrir{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 100px;
+    height: 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #TextoAps{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px auto;
+    width: 250px;
+    height: 360px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #TextoDeAmorPgDois{
+    text-align: center;
+    font-style: italic;
+    background: #f5c76a;
+    border-radius: 20px;
+    padding: 15px;  
+    margin: 15px auto;
+    width: 250px;
+    height: 1500px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #flowers-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+    }
+
+
+    .flower {
+    position: absolute;
+    bottom: -120px;
+    width: 100px;
+    height: 100px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.70;
+    animation: subirFlores linear infinite;
+    }
+
+    .tulipa {
+    background-image: url("tulipa-rosa.png");
+    left: 50%;
+    animation-duration: 35s;
+    }
+
+    .girassol {
+    background-image: url("girassol.png");
+    left: 40%;
+    animation-duration: 39s;
+    }
+
+    .flower:nth-child(2) { left: 40%; animation-duration: 46s; }
+    .flower:nth-child(3) { left: 10%; animation-duration: 50s; }
+    .flower:nth-child(4) { left: 80%; animation-duration: 55s; }
+
+    @keyframes subirFlores {
+    from {
+    transform: translateY(0) rotate(0deg);
+    }
+    to {
+    transform: translateY(-130vh) rotate(25deg);
+    }
+}
